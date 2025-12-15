@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cau 2</title>
+    <style>
+        .hide{
+            /* display: none; */
+            filter: blur(10px);
+        }
+    </style>
+</head>
+<body>
+    <div class="title">Thong bao se bi mo di</div>
+    <div class="content">
+        <div class="strong" id="alert">Thông báo sẽ mờ đi trong 5s</div>
+    </div>
+    <script>
+        function moDi(){
+            const alertElement = document.getElementById("alert");
+            if(alertElement) {
+                alertElement.classList.add('hide');
+            }
+        }
+        document.addEventListener('DOMContentLoaded', (event) => {
+            setTimeout(moDi, 2000);
+        })
+    </script>
+</body>
+</html>
